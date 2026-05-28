@@ -45,7 +45,7 @@ export default function Hero() {
             <br />
 
             <span className="bg-gradient-to-r from-cyan-400 to-purple-500 text-transparent bg-clip-text">
-              Harshit Gupta
+              Aarush Yadav
             </span>
           </h1>
 

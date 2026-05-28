@@ -80,7 +80,7 @@ export default function About() {
 
           {/* Description */}
           <p className="text-gray-400 text-base leading-8 mt-7 max-w-xl">
-            I’m Harshit Gupta, a frontend developer focused on
+            I’m Aarush Yadav, a frontend developer focused on
             creating modern, responsive and visually appealing
             web applications with clean UI and smooth animations.
           </p>

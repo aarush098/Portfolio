@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 const education = [
   {
     year: "2024 - Present",
-    title: "B.Tech in Computer Science  Engineering & Artificial Intelligence",
+    title: "B.Tech in Information Technology",
     college: "ABES Engineering College",
     desc:
       "Currently pursuing B.Tech with focus on frontend development, DSA and modern web technologies.",
@@ -13,35 +13,24 @@ const education = [
   },
 
   {
-    year: "2022 - 2024",
-    title: "Diploma In Information Technology",
-    college: "BTEUP",
-    desc:
-      "Completed diploma with strong understanding of programming, web development and computer fundamentals.",
-    percentage: "70.8%",
-    progress: "70.8%",
-    color: "from-purple-500 to-pink-500",
-  },
-
-  {
-    year: "2020 - 2021",
+    year: "2021-2022",
     title: "Intermediate (12th)",
-    college: "UPMSP Board",
+    college: "UP Board",
     desc:
       "Completed higher secondary education with science stream and computer science subjects.",
-    percentage: "73.4%",
-    progress: "73.4%",
+    percentage: "68.6%",
+    progress: "68.6%",
     color: "from-orange-500 to-yellow-500",
   },
 
   {
-    year: "2018 - 2019",
+    year: "2017-2018",
     title: "High School (10th)",
-    college: "UPMSP Board",
+    college: "CBSE Board",
     desc:
       "Completed high school education with strong interest in technology and computers.",
-    percentage: "77.7%",
-    progress: "77.7%",
+    percentage: "67.8%",
+    progress: "67.8%",
     color: "from-green-500 to-emerald-500",
   },
 ];

@@ -14,7 +14,7 @@ export default function Footer() {
         <div>
           
           <h2 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 text-transparent bg-clip-text">
-            Harshit Gupta
+            Aarush Yadav
           </h2>
 
           <p className="text-gray-400 mt-2 text-sm">
@@ -50,7 +50,7 @@ export default function Footer() {
 
       {/* Bottom */}
       <div className="text-center text-gray-500 text-sm mt-8">
-        © 2026 Harshit Gupta. All Rights Reserved.
+        © 2026 Aarush Yadav. All Rights Reserved.
       </div>
     </footer>
   );

@@ -1,5 +1,6 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
+// import { FaJava } from "react-icons/fa";
 
 import "swiper/css";
 
@@ -10,13 +11,13 @@ import {
   FaCss3Alt,
   FaBootstrap,
   FaGitAlt,
+  FaJava,
 } from "react-icons/fa";
 
 import {
   SiTailwindcss,
   SiFirebase,
   SiFramer,
-  SiCplusplus,
 } from "react-icons/si";
 
 const skills = [
@@ -75,8 +76,8 @@ const skills = [
   },
 
   {
-    name: "C++",
-    icon: <SiCplusplus />,
+    name: "Java Programming",
+    icon: <FaJava />,
     color: "text-blue-500",
   },
 ];
